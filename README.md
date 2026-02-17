@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Iker
 
-<!--
-**IkerWuJia/ikerwujia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Year 11 (UK) student interested in physics, mathematics, and scientific computing.
 
-Here are some ideas to get you started:
+Currently learning Python through CS50P and exploring how programming can be used to simulate physical systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current focus
+
+- Learning Python (CS50P)
+- Physics and mathematics studies
+- Developing programming skills for scientific applications
+
+## Interests
+
+Computational physics, numerical simulation, and scientific programming.
+
